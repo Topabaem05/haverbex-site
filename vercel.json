@@ -1,0 +1,11 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "www.haverbex.cloud" }],
+      "destination": "https://haverbex.cloud/$1",
+      "permanent": true
+    }
+  ]
+}
