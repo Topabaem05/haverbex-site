@@ -6,6 +6,12 @@
       "has": [{ "type": "host", "value": "www.haverbex.cloud" }],
       "destination": "https://haverbex.cloud/$1",
       "permanent": true
+    },
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "haverbex-site.vercel.app" }],
+      "destination": "https://haverbex.cloud/$1",
+      "permanent": true
     }
   ]
 }
